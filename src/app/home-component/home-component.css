@@ -1,0 +1,42 @@
+.hero {
+  text-align: center;
+  padding: 48px 16px;
+  background: #ffddf7;
+}
+
+.hero h1 {
+  margin: 0 0 8px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 10px 20px;
+  background: #48004b;
+  color: #fff;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 24px 16px;
+}
+
+.card {
+  flex: 1 1 250px;
+  padding: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+.card a {
+  color: #7a0060;
+  text-decoration: none;
+}

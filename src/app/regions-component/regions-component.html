@@ -1,0 +1,22 @@
+<h1>Települések</h1>
+
+<table class="telepulesek">
+  <thead>
+    <tr>
+      <th>Név</th>
+      <th>Megye</th>
+      <th>Terület (km²)</th>
+      <th>Népesség (fő)</th>
+      <th>Népsűrűség (fő/km²)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let t of telepulesek">
+      <td>{{ t.nev }}</td>
+      <td>{{ t.megye }}</td>
+      <td>{{ t.terulet | number:'1.2-2':'hu' }}</td>
+      <td>{{ t.nepesseg }}</td>
+      <td>{{ t.nepsuruseg | number:'1.2-2':'hu' }}</td>
+    </tr>
+  </tbody>
+</table>

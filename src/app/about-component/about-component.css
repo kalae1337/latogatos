@@ -1,0 +1,67 @@
+:host {
+  display: flex;
+  justify-content: center;
+  padding: 48px 16px;
+}
+
+.card {
+  width: 100%;
+  max-width: 360px;
+  padding: 32px 24px;
+  text-align: center;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+.avatar {
+  width: 88px;
+  height: 88px;
+  margin: 0 auto 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #1976d2;
+  color: #fff;
+  font-size: 32px;
+  font-weight: 600;
+}
+
+h1 {
+  margin: 0;
+  font-size: 24px;
+  color: #830da1;
+}
+
+.role {
+  margin: 4px 0 16px;
+  color: #777;
+}
+
+.date {
+  line-height: 1.6;
+  color: #444;
+}
+
+.links {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.links a {
+  padding: 8px 16px;
+  border-radius: 6px;
+  background: #ebe3fd;
+  color: #380046;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.15s ease;
+}
+
+.links a:hover {
+  background: #f3bbfb;
+}

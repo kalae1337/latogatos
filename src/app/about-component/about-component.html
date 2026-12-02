@@ -1,0 +1,10 @@
+<div class="card">
+  <h1>{{ developer.name }}</h1>
+  <p class="role">{{ developer.role }}</p>
+  <p class="date">{{ developer.date }}</p>
+  <a href="https://github.com/kalae1337/latogatos" class="project">Project: {{ developer.project }}</a>
+
+  <div class="links">
+    <a [href]="developer.github" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</div>
